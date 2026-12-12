@@ -814,6 +814,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TrustyCap](https://trustycap.com) `https://mcp.trustycap.com/mcp`
   [![TrustyCap MCP connector](https://glama.ai/mcp/connectors/com.trustycap/trustycap/badges/score.svg)](https://glama.ai/mcp/connectors/com.trustycap/trustycap)
   🔓 - Add production storage, data, jobs, webhooks, email and secrets to an app, and meter the usage.
+- [Upnodes](https://upnodes.net/en/docs/mcp/) `https://mcp.upnodes.net/mcp`
+  [![Upnodes MCP connector](https://glama.ai/mcp/connectors/net.upnodes.mcp/upnodes/badges/score.svg)](https://glama.ai/mcp/connectors/net.upnodes.mcp/upnodes)
+  🔑 - Manage authoritative DNS zones, deploy static sites and run code in sandboxes on Upnodes.
 - [Utplava](https://utplava.dev/mcp/) `https://app.utplava.dev/api/mcp`
   [![Utplava MCP connector](https://glama.ai/mcp/connectors/dev.utplava.app/utplava/badges/score.svg)](https://glama.ai/mcp/connectors/dev.utplava.app/utplava)
   🔐 - Deploy GitHub repos built with AI tools: put apps online, check status, read logs and set environment variables.
